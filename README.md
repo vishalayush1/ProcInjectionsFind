@@ -98,8 +98,4 @@ python vol.py -l vmi://win10_Guest --profile=Win10x64_14393 procinjectionsfind
 
 ---
 
-## Author & Contact
 
-- **Author**: Darshan M Tank
-- **Email**: [dmtank@gmail.com](mailto:dmtank@gmail.com)
-- **Twitter**: `@darshan_m_tank`
